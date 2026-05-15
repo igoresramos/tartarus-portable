@@ -1,0 +1,5 @@
+---
+project: PLACEHOLDER_SLUG
+---
+
+# LOG -- PLACEHOLDER_NOME

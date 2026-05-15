@@ -1,0 +1,45 @@
+# Logs de execucao local
+.claude/scripts/*.log
+
+# State local do Claude Code (gerado em runtime)
+.claude.json
+.claude/history.jsonl
+.claude/projects/
+.claude/usage-data/
+.claude/backups/
+.claude/paste-cache/
+.claude/tasks/
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
+.claude/ide/
+
+# Dotfiles do shell
+.bashrc
+.bashrc.original
+.bashrc.bak
+.profile
+.profile.original
+.profile.bak
+.gitconfig.original
+.gitconfig.bak
+.bash_logout
+.bash_history
+.python_history
+.lesshst
+.viminfo
+.sudo_as_admin_successful
+.wget-hsts
+
+# Cache de tools/scripts
+__pycache__/
+*.pyc
+.npm/
+.cache/
+.config/
+.local/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
